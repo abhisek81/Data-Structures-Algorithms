@@ -1,4 +1,12 @@
-#Put one pointer at the start and one at the end, and move them toward each other. Each pointer skips over anything that isn't a letter or digit. Compare the two characters ignoring case. A mismatch means it's not a palindrome. If the pointers meet without a mismatch, it is one.
+"""
+Approach: two pointers
+- Put one pointer at the start and one at the end,
+  and move them toward each other.
+- Each pointer skips over anything that isn't a letter or digit.
+- Compare the two characters ignoring case.
+- A mismatch means it's not a palindrome.
+- If the pointers meet without a mismatch, it is one.
+"""
 class Solution:
     def isPalindrome(self, s: str) -> bool:
         l = 0
