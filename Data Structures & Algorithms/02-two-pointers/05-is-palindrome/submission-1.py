@@ -1,4 +1,29 @@
 """
+Problem: Valid Palindrome
+
+Given a string s, return True if it reads the same forwards and
+backwards, otherwise return False.
+- Only letters (A-Z, a-z) and digits (0-9) count; skip everything else.
+- Uppercase and lowercase are treated as the same.
+
+Example 1:
+    Input:  s = "Was it a car or a cat I saw?"
+    Output: True
+    Why:    after cleaning it becomes "wasitacaroracatisaw",
+            which is the same reversed.
+
+Example 2:
+    Input:  s = "tab a cat"
+    Output: False
+    Why:    after cleaning it becomes "tabacat",
+            and reversed that is "tacabat".
+
+Example 3:
+    Input:  s = " ,."
+    Output: True
+    Why:    nothing is left after cleaning, and an empty
+            string counts as a palindrome.
+
 Approach: two pointers
 - Put one pointer at the start and one at the end,
   and move them toward each other.
