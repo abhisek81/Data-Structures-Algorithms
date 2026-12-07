@@ -3,7 +3,7 @@
 My Python solutions to data structures and algorithms problems, organised by topic.
 Problems follow the [NeetCode roadmap](https://neetcode.io/roadmap) order, plus extra practice problems.
 
-**Progress:** 27 problems · 60 submissions · 7 topics
+**Progress:** 27 problems · 61 submissions · 7 topics
 
 ## Topics
 
@@ -46,7 +46,7 @@ Problems follow the [NeetCode roadmap](https://neetcode.io/roadmap) order, plus 
 
 | # | Problem | Submissions |
 |---|---|---|
-| 05 | [Valid Palindrome](Data%20Structures%20%26%20Algorithms/02-two-pointers/05-is-palindrome) | 2 |
+| 05 | [Valid Palindrome](Data%20Structures%20%26%20Algorithms/02-two-pointers/05-is-palindrome) | 3 |
 | 14 | [Reverse String](Data%20Structures%20%26%20Algorithms/02-two-pointers/14-reverse-string) | 3 |
 | 15 | [Reverse Words in a String](Data%20Structures%20%26%20Algorithms/02-two-pointers/15-reverse-words-in-a-string) | 2 |
 | 16 | [String Compression](Data%20Structures%20%26%20Algorithms/02-two-pointers/16-string-compression) | 1 |
