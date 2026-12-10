@@ -10,4 +10,4 @@ def reverse_words(sentence):
     # Join the words back together with a single space between them.
     return " ".join(reversed_words)
 
-print(reverse_words("  load   the raw data "))
+print(reverse_words("  load   the raw data ")) #data raw the load
